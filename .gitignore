@@ -1,1 +1,36 @@
 *.exe
+# Зависимости Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Переменные окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Файлы операционной системы (Windows/Mac)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Файлы IDE и редакторов
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Логи и временные файлы Docker
+*.log
+
+# Папки IDE и системный мусор
+.vs/
+node_modules/
+bin/
+obj/
+*.user
